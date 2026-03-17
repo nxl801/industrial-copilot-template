@@ -1,5 +1,7 @@
 # 工业自动化产品测试 Copilot 模板（HMI / PLC / 变频器 / 伺服）
 
+> English version: [README_EN.md](./README_EN.md)
+
 这是一套可直接拷贝到 VS Code / GitHub Copilot 自定义目录中使用的模板项目，目标是帮助团队建立如下工作流：
 
 1. 从产品 Spec / 需求文档中提取可测试需求
@@ -436,12 +438,14 @@ npm run test:hmi
 ## License / Copyright
 
 ### License
-建议以 **MIT License** 开源，便于团队和社区复用、修改和二次集成。
+当前采用 **MIT License**，便于团队和社区复用、修改和二次集成。
 
 ### Copyright
-Copyright (c) 2026 倪晓磊
+当前公开仓库使用更克制的公开写法：
 
-如果你后续想换成 Apache-2.0 或在公司名义下发布，也可以再调整。
+`Copyright (c) 2026 nxl801`
+
+这样更适合公开发布场景；如果你后续想改成公司名义、组织名义或 `contributors` 形式，也可以再调整。
 
 ---
 

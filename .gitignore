@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Node
+node_modules/
+playwright-report/
+
+# Local env
+.env
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime outputs
+artifacts/*
+logs/*
+reports/*
+
+# Keep directories
+!artifacts/.gitkeep
+!logs/.gitkeep
+!reports/.gitkeep
