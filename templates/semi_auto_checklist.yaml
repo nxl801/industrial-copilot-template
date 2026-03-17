@@ -1,0 +1,15 @@
+testcase_id: SERVO_REC_TC_003
+execution_mode: semi_auto
+scriptable: partial
+required_manual_actions:
+  - connect device to approved lab fixture
+  - confirm test area is clear
+  - power cycle device after operator approval
+automated_part:
+  - poll startup status
+  - read alarm code
+  - export startup log
+manual_confirmation_points:
+  - confirm no abnormal sound
+  - confirm no unexpected motion
+  - confirm panel indicator state

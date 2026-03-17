@@ -1,0 +1,31 @@
+testcase_id: SERVO_SAFE_TC_004
+requirement_id: SAFE_004
+product_type: servo
+module: motion_safety
+testcase_title: Emergency stop results in safe stop state
+objective: Verify that emergency stop leads to safe stop behavior.
+preconditions:
+  - servo connected to approved lab fixture
+  - safety area clear
+test_steps:
+  - put drive into runnable state
+  - trigger emergency stop
+  - observe state transition
+expected_result:
+  - system enters safe stop state
+  - no unexpected continued motion
+  - state indication matches requirement
+priority: P0
+required_observability:
+  - operator observation
+  - status word
+  - alarm code
+evidence_needed:
+  - video
+  - operator note
+  - status dump
+safety_sensitive: true
+requires_real_hardware: true
+requires_visual_confirmation: true
+traceability:
+  - spec section 7.1.3

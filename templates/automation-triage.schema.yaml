@@ -1,0 +1,11 @@
+testcase_id: PLC_COM_TC_001
+execution_mode: auto
+scriptable: yes
+automation_reason: Protocol request and response behavior plus device logging are deterministic and machine-observable.
+blocking_factors: []
+required_manual_actions: []
+safety_risk_level: low
+recommended_framework: pytest
+recommended_observability:
+  - packet_capture
+  - structured_log

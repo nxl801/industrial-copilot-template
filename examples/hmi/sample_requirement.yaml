@@ -1,0 +1,12 @@
+requirement_id: HMI_AUTH_001
+source_section: 4.2.1
+requirement_summary: HMI shall require login before engineering settings are accessible
+requirement_text: Engineering settings shall be protected by authentication.
+category: security_auth
+observability:
+  - ui_login_prompt
+needs_clarification: false
+ambiguity_reason: ""
+notes_for_testing:
+  - validate unauthenticated access denial
+inferred_assumptions: []

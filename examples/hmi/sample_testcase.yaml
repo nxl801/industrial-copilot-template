@@ -1,0 +1,27 @@
+testcase_id: HMI_AUTH_TC_001
+requirement_id: HMI_AUTH_001
+product_type: hmi
+module: user_auth
+testcase_title: Engineering settings require login
+objective: Verify that unauthenticated users cannot enter engineering settings.
+preconditions:
+  - HMI is running
+  - engineering settings menu is visible
+test_steps:
+  - open the main screen
+  - click engineering settings
+expected_result:
+  - login dialog appears
+  - settings page remains inaccessible
+priority: P0
+required_observability:
+  - UI state
+  - screenshot
+evidence_needed:
+  - before screenshot
+  - after screenshot
+safety_sensitive: false
+requires_real_hardware: false
+requires_visual_confirmation: false
+traceability:
+  - spec section 4.2.1

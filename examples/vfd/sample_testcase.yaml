@@ -1,0 +1,27 @@
+testcase_id: VFD_CFG_TC_002
+requirement_id: VFD_CFG_002
+product_type: vfd
+module: parameter_config
+testcase_title: Invalid acceleration time is rejected
+objective: Verify that invalid acceleration time configuration is rejected.
+preconditions:
+  - drive connected in approved lab setup
+  - configuration interface reachable
+test_steps:
+  - write invalid acceleration time value
+  - observe configuration response
+expected_result:
+  - invalid value is rejected
+  - corresponding diagnostic indication is available
+priority: P1
+required_observability:
+  - config response
+  - diagnostic code
+evidence_needed:
+  - response capture
+  - event log
+safety_sensitive: false
+requires_real_hardware: false
+requires_visual_confirmation: false
+traceability:
+  - spec section 5.1.2

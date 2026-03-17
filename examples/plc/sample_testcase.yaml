@@ -1,0 +1,28 @@
+testcase_id: PLC_COM_TC_001
+requirement_id: PLC_COM_001
+product_type: plc
+module: communication
+testcase_title: Unsupported Modbus function code rejection
+objective: Verify rejection of unsupported Modbus function codes.
+preconditions:
+  - PLC or simulator reachable
+  - Modbus TCP enabled
+test_steps:
+  - send unsupported function code
+  - capture response
+  - read diagnostic log
+expected_result:
+  - error response returned
+  - log entry recorded
+priority: P1
+required_observability:
+  - network capture
+  - device log
+evidence_needed:
+  - pcap
+  - log export
+safety_sensitive: false
+requires_real_hardware: false
+requires_visual_confirmation: false
+traceability:
+  - spec section 4.2.3
